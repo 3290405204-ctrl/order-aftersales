@@ -1,0 +1,83 @@
+.loginpage {
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+	background: #16324d;
+	font-family: "Microsoft YaHei", SimSun, sans-serif;
+}
+.logintable {
+	width: 860px;
+	margin: 110px auto 0;
+	background: #fff;
+	border: 1px solid #0f2438;
+}
+.loginleft {
+	width: 400px;
+	background: #1f4e79;
+	color: #fff;
+	padding: 48px 36px;
+	vertical-align: top;
+}
+.lefttitle {
+	font-size: 28px;
+	font-weight: bold;
+	line-height: 1.4;
+}
+.leftline {
+	width: 56px;
+	height: 3px;
+	background: #f0b429;
+	margin: 16px 0 18px;
+}
+.loginleft p {
+	margin: 0 0 10px;
+	line-height: 1.7;
+	color: #d7e6f5;
+	font-size: 14px;
+}
+.loginright {
+	padding: 42px 36px;
+	vertical-align: top;
+	background: #fff;
+}
+.formtitle {
+	font-size: 20px;
+	color: #1f4e79;
+	margin-bottom: 18px;
+	font-weight: bold;
+}
+.loginright .lab {
+	width: 70px;
+	padding: 10px 0;
+	color: #333;
+}
+.loginright input[type=text],
+.loginright input[type=password] {
+	width: 240px;
+	height: 32px;
+	border: 1px solid #9aafc2;
+	padding: 0 8px;
+	font-size: 14px;
+}
+.loginbtn {
+	width: 120px;
+	height: 34px;
+	margin-top: 8px;
+	background: #1f4e79;
+	color: #fff;
+	border: 1px solid #163a5c;
+	cursor: pointer;
+	font-size: 14px;
+}
+.loginbtn:hover {
+	background: #163a5c;
+}
+.loginerr {
+	color: #b42318;
+	margin-bottom: 10px;
+}
+
+@media (max-width: 720px) {
+	.logintable { width: 92%; margin-top: 40px; }
+	.loginleft, .loginright { display: block; width: auto; }
+}

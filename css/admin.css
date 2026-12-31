@@ -1,0 +1,159 @@
+/* 后台页面样式 */
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Microsoft YaHei", SimSun, sans-serif;
+	font-size: 13px;
+	color: #333;
+	background: #e9eef3;
+}
+a { color: #1a5fb4; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.top {
+	height: 48px;
+	background: #2f4054;
+	color: #fff;
+	line-height: 48px;
+	padding: 0 16px;
+}
+.top .sysname { font-size: 16px; font-weight: bold; }
+.top .userinfo { float: right; font-size: 12px; }
+.top .userinfo a { color: #d7e3f0; margin-left: 12px; }
+
+.wrap { display: table; width: 100%; }
+.left {
+	display: table-cell;
+	width: 190px;
+	background: #243140;
+	vertical-align: top;
+	min-height: 640px;
+}
+.left .group {
+	color: #8ea0b3;
+	padding: 12px 16px 6px;
+	font-size: 12px;
+}
+.left a {
+	display: block;
+	color: #d5dee8;
+	padding: 8px 16px 8px 22px;
+	text-decoration: none;
+	border-left: 3px solid transparent;
+}
+.left a:hover, .left a.cur {
+	background: #1b2733;
+	color: #fff;
+	border-left-color: #3d8bfd;
+	text-decoration: none;
+}
+
+.main {
+	display: table-cell;
+	vertical-align: top;
+	padding: 12px 16px 24px;
+}
+.crumb {
+	color: #666;
+	margin-bottom: 10px;
+}
+.box {
+	background: #fff;
+	border: 1px solid #cfd8e3;
+	padding: 12px;
+	margin-bottom: 12px;
+	overflow-x: auto;
+}
+.box h3 {
+	margin: 0 0 10px;
+	font-size: 14px;
+	border-bottom: 1px solid #e5ebf1;
+	padding-bottom: 8px;
+}
+
+.todo td { text-align: center; }
+.todo .num { font-size: 20px; color: #c0392b; font-weight: bold; }
+
+table.list {
+	width: 100%;
+	border-collapse: collapse;
+	background: #fff;
+}
+table.list th, table.list td {
+	border: 1px solid #d5dee8;
+	padding: 7px 8px;
+	text-align: left;
+}
+table.list th {
+	background: #f3f6f9;
+	font-weight: bold;
+	color: #445;
+}
+table.list tr:hover td { background: #f7fbff; }
+
+.search { margin-bottom: 10px; }
+.search input, .search select, .form input, .form select, .form textarea {
+	border: 1px solid #b7c3d0;
+	padding: 4px 6px;
+	font-size: 13px;
+	font-family: inherit;
+}
+.search input { width: 180px; }
+.search input[type=checkbox] { width: auto; }
+.search label { white-space: nowrap; }
+.btn, input.btn, button.btn {
+	display: inline-block;
+	background: #2f6fad;
+	color: #fff !important;
+	border: 1px solid #275f96;
+	padding: 4px 12px;
+	cursor: pointer;
+	text-decoration: none !important;
+	font-size: 13px;
+}
+.btn.gray {
+	background: #f4f6f8;
+	color: #333 !important;
+	border-color: #b7c3d0;
+}
+.btn.red { background: #b94a48; border-color: #a33f3d; }
+
+.form table { width: 100%; }
+.form td { padding: 6px 4px; vertical-align: top; }
+.form .lab { width: 90px; color: #555; padding-top: 8px; }
+.form input[type=text], .form input[type=password], .form input[type=number], .form select { width: 240px; }
+.form textarea { width: 520px; }
+
+.st { padding: 1px 6px; border: 1px solid #ccc; background: #f7f7f7; }
+.st.pending, .st.open { color: #a15c00; border-color: #e0c08a; background: #fff8ea; }
+.st.paid, .st.processing { color: #1a5fb4; border-color: #9dbce0; background: #eef5fc; }
+.st.shipped { color: #5b3ea6; border-color: #c3b6e4; background: #f4f0fb; }
+.st.completed, .st.resolved { color: #2d7a3a; border-color: #a9d0b0; background: #eef8f0; }
+.st.cancelled, .st.closed { color: #666; }
+.st.high { color: #b42318; border-color: #e3aaa6; background: #fdecea; }
+.st.low { color: #1a5fb4; }
+
+.page { margin-top: 10px; color: #666; }
+.page a, .page span { margin-right: 6px; }
+.tip { color: #888; }
+.warn { color: #c0392b; }
+.okmsg { color: #2d7a3a; margin-bottom: 8px; }
+
+.foot {
+	text-align: center;
+	color: #889;
+	padding: 8px 0 16px;
+	font-size: 12px;
+}
+
+@media (max-width: 800px) {
+	.wrap, .left, .main { display: block; width: auto; }
+	.left { min-height: 0; padding-bottom: 8px; }
+	.left a { display: inline-block; padding: 8px 10px; border-left: 0; }
+	.top { height: auto; line-height: 28px; padding: 8px 12px; }
+	.top .userinfo { float: none; display: block; }
+	.form input[type=text], .form input[type=password], .form input[type=number], .form select, .form textarea {
+		width: 100%;
+		max-width: 360px;
+	}
+}
